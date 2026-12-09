@@ -1,6 +1,7 @@
 ## Hi, I'm Taeyong Lee (이태용)
 
 **Power plant engineer turning 30 years of field experience into data and AI tools.**
+
 발전 현장 30년의 경험을 데이터와 AI 도구로 옮기고 있는 발전 엔지니어입니다.
 
 ### About
@@ -20,6 +21,7 @@
 ### What I build
 
 I build the tools I wished for in the control room — without formal developer training, using Python and AI coding assistants.
+
 제어실에서 "이런 게 있었으면" 했던 도구를 직접 만듭니다. 정식 개발 교육 없이 Python과 AI 코딩 도구로 만들고 있습니다.
 
 | Project | Description |
@@ -39,6 +41,7 @@ Python · pandas · Streamlit · React (learning) · Claude Code
 ### Open to
 
 Technical advisory · Collaboration on plant O&M, power market and AI projects
+
 기술자문, 발전 운영·전력시장·AI 프로젝트 협업 제안을 환영합니다.
 
 ### Contact
