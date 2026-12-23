@@ -26,7 +26,7 @@ I build the tools I wished for in the control room — without formal developer 
 
 | Project | Description |
 |---|---|
-| [combined-cycle-ops-analysis](https://github.com/tylee-energyAX/combined-cycle-ops-analysis) | Combined-cycle alarm & operations analysis: automatic alarm classification, startup/shutdown scoring against a golden sequence, cycle reports (Python, Streamlit). Sample data only. |
+| [combined-cycle-ops-analysis](https://github.com/tylee-energyAX/combined-cycle-ops-analysis) | Combined-cycle alarm & operations analysis: automatic alarm classification, startup/shutdown scoring against a golden sequence, cycle reports (Python, Streamlit). De-identified operating data. |
 | [korea-power-market-analysis](https://github.com/tylee-energyAX/korea-power-market-analysis) · [**Live demo**](https://tylee-energyax.github.io/korea-power-market-analysis/) | Korea power market pattern dashboard: yearly, seasonal and weekday patterns of hourly SMP and national demand, built on public KPX data 2023–2025 (ECharts, static page). |
 
 *More coming: plant maintenance tools.*
